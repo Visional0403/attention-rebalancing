@@ -1,0 +1,100 @@
+panel,pair,training_range,short_training_percent,distant_weight_fraction_retained,metric,score,cohort_size,cohort_unit
+h,SegFormer-B0 / UAVid,short,100,0.0,mIoU_percent,66.7470829403171,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.125,mIoU_percent,67.18326116140194,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.25,mIoU_percent,67.40818936480497,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.375,mIoU_percent,67.0418955797259,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.5,mIoU_percent,66.01176205552417,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.625,mIoU_percent,64.24004363131858,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.75,mIoU_percent,62.205833322412474,14,regions
+h,SegFormer-B0 / UAVid,short,100,0.875,mIoU_percent,59.6702550620144,14,regions
+h,SegFormer-B0 / UAVid,short,100,1.0,mIoU_percent,56.392852341993084,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.0,mIoU_percent,59.92394831833352,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.125,mIoU_percent,61.03191719106024,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.25,mIoU_percent,62.045384311456594,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.375,mIoU_percent,63.122787394971766,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.5,mIoU_percent,64.10445674305004,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.625,mIoU_percent,65.02921719594727,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.75,mIoU_percent,65.62239307979647,14,regions
+h,SegFormer-B0 / UAVid,long,0,0.875,mIoU_percent,65.91517318743772,14,regions
+h,SegFormer-B0 / UAVid,long,0,1.0,mIoU_percent,65.88724121993775,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.0,mIoU_percent,67.05026864269652,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.125,mIoU_percent,67.2941870783842,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.25,mIoU_percent,67.46515620147635,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.375,mIoU_percent,67.5005493547606,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.5,mIoU_percent,67.52173873518808,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.625,mIoU_percent,67.43403496284637,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.75,mIoU_percent,67.21681640415547,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,0.875,mIoU_percent,66.8573189803109,14,regions
+h,SegFormer-B0 / UAVid,mixed,50,1.0,mIoU_percent,66.33324891367761,14,regions
+i,DeiT-Tiny / NYU Depth V2,short,100,0.0,mae_m,0.4446150160063467,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.125,mae_m,0.4438820144907529,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.25,mae_m,0.45691637754506476,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.375,mae_m,0.47830116233157677,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.5,mae_m,0.5038097452443722,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.625,mae_m,0.5322422173348229,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.75,mae_m,0.5621811686937781,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,0.875,mae_m,0.5893892398498796,32,original_images
+i,DeiT-Tiny / NYU Depth V2,short,100,1.0,mae_m,0.6071562747893483,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.0,mae_m,0.6132192549419867,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.125,mae_m,0.5742775364850632,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.25,mae_m,0.5336740716240538,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.375,mae_m,0.4935951288918673,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.5,mae_m,0.4579354122239796,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.625,mae_m,0.428093735028246,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.75,mae_m,0.4059734039345442,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,0.875,mae_m,0.3977056804868008,32,original_images
+i,DeiT-Tiny / NYU Depth V2,long,0,1.0,mae_m,0.40424283681557477,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.0,mae_m,0.4518434714787399,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.125,mae_m,0.43757493084398447,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.25,mae_m,0.42884156546598184,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.375,mae_m,0.4230771081889299,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.5,mae_m,0.4189684357743092,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.625,mae_m,0.4156797784628128,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.75,mae_m,0.4127640680471815,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,0.875,mae_m,0.41036735936253493,32,original_images
+i,DeiT-Tiny / NYU Depth V2,mixed,50,1.0,mae_m,0.4086720085766574,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.0,mae_m,0.6132192549419867,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.125,mae_m,0.5742775364850632,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.25,mae_m,0.5336740716240538,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.375,mae_m,0.4935951288918673,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.5,mae_m,0.4579354122239796,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.625,mae_m,0.428093735028246,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.75,mae_m,0.4059734039345442,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,0.875,mae_m,0.3977056804868008,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,0,1.0,mae_m,0.40424283681557477,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.0,mae_m,0.4679627108349518,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.125,mae_m,0.45339142204887545,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.25,mae_m,0.44403051374011954,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.375,mae_m,0.43760601186637405,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.5,mae_m,0.4320970556714612,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.625,mae_m,0.425880510835869,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.75,mae_m,0.41859250037977624,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,0.875,mae_m,0.41127058591809373,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,25,1.0,mae_m,0.4052454200856657,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.0,mae_m,0.4518434714787399,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.125,mae_m,0.43757493084398447,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.25,mae_m,0.42884156546598184,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.375,mae_m,0.4230771081889299,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.5,mae_m,0.4189684357743092,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.625,mae_m,0.4156797784628128,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.75,mae_m,0.4127640680471815,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,0.875,mae_m,0.41036735936253493,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,50,1.0,mae_m,0.4086720085766574,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.0,mae_m,0.451794390372411,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.125,mae_m,0.44500573233902285,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.25,mae_m,0.4442344415567745,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.375,mae_m,0.44500183212224215,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.5,mae_m,0.4456275962845584,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.625,mae_m,0.44542154037298465,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.75,mae_m,0.44434736399978125,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,0.875,mae_m,0.4433033269104082,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,75,1.0,mae_m,0.4436332053978266,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.0,mae_m,0.4446150160063467,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.125,mae_m,0.4438820144907529,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.25,mae_m,0.45691637754506476,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.375,mae_m,0.47830116233157677,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.5,mae_m,0.5038097452443722,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.625,mae_m,0.5322422173348229,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.75,mae_m,0.5621811686937781,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,0.875,mae_m,0.5893892398498796,32,original_images
+j,DeiT-Tiny / NYU Depth V2,,100,1.0,mae_m,0.6071562747893483,32,original_images

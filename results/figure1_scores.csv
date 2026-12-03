@@ -1,0 +1,57 @@
+panel,pair,comparison,seed,training_range,inference_range,metric,score,original_images,scoring_region
+c,SegFormer-B0 / UAVid,crop,42,short,512x512,mIoU_percent,68.00642966440743,70,Common central 2048-pixel-high strip
+c,SegFormer-B0 / UAVid,crop,42,short,2048x2048,mIoU_percent,61.89595097396827,70,Common central 2048-pixel-high strip
+c,SegFormer-B0 / UAVid,crop,42,long,512x512,mIoU_percent,57.22605242806201,70,Common central 2048-pixel-high strip
+c,SegFormer-B0 / UAVid,crop,42,long,2048x2048,mIoU_percent,65.64094877416125,70,Common central 2048-pixel-high strip
+e,DeiT-Tiny / NYU Depth V2,crop,42,short,224x224,AbsRel,0.2696285433058276,654,All valid original pixels
+e,DeiT-Tiny / NYU Depth V2,crop,42,short,480x640,AbsRel,0.3048286104751623,654,All valid original pixels
+e,DeiT-Tiny / NYU Depth V2,crop,42,long,224x224,AbsRel,0.29658944217464034,654,All valid original pixels
+e,DeiT-Tiny / NYU Depth V2,crop,42,long,480x640,AbsRel,0.19944452185391667,654,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,short,512x512,mIoU_percent,67.96870290353142,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,short,1024x1024,mIoU_percent,66.72171113058221,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,short,2048x2048,mIoU_percent,58.33192671362849,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,long,512x512,mIoU_percent,59.045886082214395,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,long,1024x1024,mIoU_percent,63.30598041661163,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,42,long,2048x2048,mIoU_percent,65.76491819869177,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,0,short,512x512,mIoU_percent,67.61142290405394,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,0,short,2048x2048,mIoU_percent,55.851356677264576,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,0,long,512x512,mIoU_percent,58.49438411431158,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,0,long,2048x2048,mIoU_percent,64.03293904633902,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,1,short,512x512,mIoU_percent,67.43773177785218,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,1,short,2048x2048,mIoU_percent,55.41401779499956,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,1,long,512x512,mIoU_percent,60.530783013316935,70,All valid original pixels
+d,SegFormer-B0 / UAVid,attention,1,long,2048x2048,mIoU_percent,65.69093281765291,70,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,short,224x224,AbsRel,0.22530445845847716,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,short,336x336,AbsRel,0.259298561918836,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,short,480x640,AbsRel,0.27927776154871364,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,long,224x224,AbsRel,0.2806441754596302,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,long,336x336,AbsRel,0.22419008368408685,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,42,long,480x640,AbsRel,0.19585869838907277,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,0,short,224x224,AbsRel,0.2370363214064769,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,0,short,480x640,AbsRel,0.2873666456191471,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,0,long,224x224,AbsRel,0.2835015810820359,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,0,long,480x640,AbsRel,0.1950058352482202,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,1,short,224x224,AbsRel,0.2242862265469095,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,1,short,480x640,AbsRel,0.2931054611712836,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,1,long,224x224,AbsRel,0.2754176487846106,654,All valid original pixels
+f,DeiT-Tiny / NYU Depth V2,attention,1,long,480x640,AbsRel,0.19448898946554896,654,All valid original pixels
+g,DeiT-Tiny / UAVid,attention,42,short,short,mIoU_percent,63.40456765793461,70,All valid original pixels
+g,DeiT-Tiny / UAVid,attention,42,short,long,mIoU_percent,50.87198937646462,70,All valid original pixels
+g,DeiT-Tiny / UAVid,attention,42,long,short,mIoU_percent,47.732051802163845,70,All valid original pixels
+g,DeiT-Tiny / UAVid,attention,42,long,long,mIoU_percent,60.7147732431273,70,All valid original pixels
+h,SegFormer-B0 / DeepGlobe,attention,42,short,short,mIoU_percent,49.17325584466952,160,All valid original pixels
+h,SegFormer-B0 / DeepGlobe,attention,42,short,long,mIoU_percent,46.9746482918387,160,All valid original pixels
+h,SegFormer-B0 / DeepGlobe,attention,42,long,short,mIoU_percent,42.723986012181584,160,All valid original pixels
+h,SegFormer-B0 / DeepGlobe,attention,42,long,long,mIoU_percent,61.27152021492917,160,All valid original pixels
+i,Hiera-Tiny / NYU Depth V2,attention,42,short,short,AbsRel,0.2714967442524918,654,All valid original pixels
+i,Hiera-Tiny / NYU Depth V2,attention,42,short,long,AbsRel,0.38436591699376027,654,All valid original pixels
+i,Hiera-Tiny / NYU Depth V2,attention,42,long,short,AbsRel,0.3071483250273875,654,All valid original pixels
+i,Hiera-Tiny / NYU Depth V2,attention,42,long,long,AbsRel,0.23585255942495742,654,All valid original pixels
+j,DeiT-Tiny / DDAD,attention,42,short,short,AbsRel,0.17609077362589026,215,All valid original pixels
+j,DeiT-Tiny / DDAD,attention,42,short,long,AbsRel,0.5104820656900938,215,All valid original pixels
+j,DeiT-Tiny / DDAD,attention,42,long,short,AbsRel,0.3888111052177461,215,All valid original pixels
+j,DeiT-Tiny / DDAD,attention,42,long,long,AbsRel,0.16202578766941972,215,All valid original pixels
+k,DINOv2-L / NYU,attention,42,short,short,AbsRel,0.3340599280451999,654,All valid original pixels
+k,DINOv2-L / NYU,attention,42,short,long,AbsRel,0.5041412382264605,654,All valid original pixels
+k,DINOv2-L / NYU,attention,42,long,short,AbsRel,0.2966411976250227,654,All valid original pixels
+k,DINOv2-L / NYU,attention,42,long,long,AbsRel,0.2136836449509547,654,All valid original pixels

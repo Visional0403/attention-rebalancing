@@ -1,0 +1,7 @@
+pair,seed,original_images,valid_pixels,selection_seconds,scan_seconds,scan_evaluations,scan_divided_by_selection,timing_basis_scan
+SegFormer-B0 / UAVid,42,70,597196800,1245.6592559,1804.0868974,11,1.448298873753024,wall-clock end to end
+DeiT-Tiny / UAVid,42,70,597196800,2377.9083782,3333.1786708,11,1.401727123449184,wall-clock end to end
+SegFormer-B0 / DeepGlobe,42,160,958807097,2623.1744294,4890.205605,11,1.8642319588783653,wall-clock end to end
+DeiT-Tiny / NYU Depth V2,42,654,200908800,1450.8972599,2811.5119397,11,1.937774656693319,wall-clock end to end
+Hiera-Tiny / NYU Depth V2,42,654,200908800,987.0348487000001,2010.971827,11,2.0373868558426307,wall-clock end to end
+DeiT-Tiny / DDAD,42,215,5192728,1348.1752784,3365.7664758,11,2.4965347827727977,wall-clock end to end

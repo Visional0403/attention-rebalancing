@@ -1,0 +1,13 @@
+panel,pair,switch,seed,output_movement_metric,magnitude_profile_contribution,checkpoint_response_contribution,fixed_minus_mixed_total,cohort_size,cohort_unit
+k,SegFormer-B0 / UAVid,expansion,42,probability_total_variation,0.0071424758051372396,0.048806431968322225,0.05594890777345946,14,regions
+k,SegFormer-B0 / UAVid,expansion,0,probability_total_variation,0.012890299817447352,0.05197000405706909,0.06486030387451644,14,regions
+k,SegFormer-B0 / UAVid,expansion,1,probability_total_variation,0.009801321955426384,0.03026142620492111,0.040062748160347494,14,regions
+k,SegFormer-B0 / UAVid,restriction,42,probability_total_variation,0.010481615171426841,0.043933387832242134,0.05441500300366897,14,regions
+k,SegFormer-B0 / UAVid,restriction,0,probability_total_variation,0.011577280527864985,0.04692803310681996,0.05850531363468493,14,regions
+k,SegFormer-B0 / UAVid,restriction,1,probability_total_variation,0.009512269144755744,0.03262829542382874,0.04214056456858448,14,regions
+l,DeiT-Tiny / NYU Depth V2,expansion,42,relative_depth_change,0.006616467210358627,0.07937928093728647,0.08599574814764512,32,original_images
+l,DeiT-Tiny / NYU Depth V2,expansion,0,relative_depth_change,0.018831042903050235,0.08722570812919761,0.10605675103224785,32,original_images
+l,DeiT-Tiny / NYU Depth V2,expansion,1,relative_depth_change,0.009235798233196223,0.09941206155577001,0.10864785978896624,32,original_images
+l,DeiT-Tiny / NYU Depth V2,restriction,42,relative_depth_change,-0.004038995299987285,0.11213023137860623,0.10809123607861894,32,original_images
+l,DeiT-Tiny / NYU Depth V2,restriction,0,relative_depth_change,0.009885595762792312,0.09347669827920305,0.10336229404199536,32,original_images
+l,DeiT-Tiny / NYU Depth V2,restriction,1,relative_depth_change,-0.0016368628368520802,0.0992443426269436,0.0976074797900915,32,original_images

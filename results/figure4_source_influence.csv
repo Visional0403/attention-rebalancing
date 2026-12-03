@@ -1,0 +1,121 @@
+panel,pair,starting_range,new_training_range,seed,additional_updates,perturbed_source,loss,switched_minus_continued_loss_response,cohort_size,cohort_unit
+d,SegFormer-B0 / UAVid,short,long,42,0,local,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,0,distant,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,50,local,weighted_pixel_cross_entropy,-0.002362703860160851,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,50,distant,weighted_pixel_cross_entropy,0.00510356892343788,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,200,local,weighted_pixel_cross_entropy,-0.015837485236780986,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,200,distant,weighted_pixel_cross_entropy,-0.0005384505770745725,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,800,local,weighted_pixel_cross_entropy,0.004236065638473346,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,800,distant,weighted_pixel_cross_entropy,0.04228948284539261,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,1600,local,weighted_pixel_cross_entropy,-0.024217756010503293,21,regions
+d,SegFormer-B0 / UAVid,short,long,42,1600,distant,weighted_pixel_cross_entropy,0.025669008016675005,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,0,local,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,0,distant,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,50,local,weighted_pixel_cross_entropy,-0.02986274078665744,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,50,distant,weighted_pixel_cross_entropy,-0.004769634832406328,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,200,local,weighted_pixel_cross_entropy,-0.041159475687891245,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,200,distant,weighted_pixel_cross_entropy,-0.03242038742506079,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,800,local,weighted_pixel_cross_entropy,-0.010829518671103178,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,800,distant,weighted_pixel_cross_entropy,0.0013026056057285724,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,1600,local,weighted_pixel_cross_entropy,-0.027740463924904674,21,regions
+d,SegFormer-B0 / UAVid,short,long,0,1600,distant,weighted_pixel_cross_entropy,-0.0004253301414705417,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,0,local,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,0,distant,weighted_pixel_cross_entropy,0,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,50,local,weighted_pixel_cross_entropy,-0.029534363853079927,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,50,distant,weighted_pixel_cross_entropy,0.03218525382024901,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,200,local,weighted_pixel_cross_entropy,0.0007844560203098053,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,200,distant,weighted_pixel_cross_entropy,0.03639330318020213,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,800,local,weighted_pixel_cross_entropy,-0.006709953393077579,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,800,distant,weighted_pixel_cross_entropy,0.02569823202100538,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,1600,local,weighted_pixel_cross_entropy,-0.02453786813254867,21,regions
+d,SegFormer-B0 / UAVid,short,long,1,1600,distant,weighted_pixel_cross_entropy,0.008446902857117702,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,0,local,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,0,distant,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,50,local,weighted_pixel_cross_entropy,-0.003982191661461478,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,50,distant,weighted_pixel_cross_entropy,-0.008460927920948182,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,200,local,weighted_pixel_cross_entropy,-0.006143283753079316,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,200,distant,weighted_pixel_cross_entropy,-0.029733367996024235,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,800,local,weighted_pixel_cross_entropy,0.014870521601378209,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,800,distant,weighted_pixel_cross_entropy,0.0005402574980897563,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,1600,local,weighted_pixel_cross_entropy,0.020672725236398123,21,regions
+e,SegFormer-B0 / UAVid,long,short,42,1600,distant,weighted_pixel_cross_entropy,0.006003203458108362,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,0,local,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,0,distant,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,50,local,weighted_pixel_cross_entropy,0.002350064704105966,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,50,distant,weighted_pixel_cross_entropy,0.0013261481321283754,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,200,local,weighted_pixel_cross_entropy,0.024554951415796368,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,200,distant,weighted_pixel_cross_entropy,0.024135480801175745,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,800,local,weighted_pixel_cross_entropy,-0.00496356504126674,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,800,distant,weighted_pixel_cross_entropy,-0.01967558176034973,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,1600,local,weighted_pixel_cross_entropy,0.023578077321872115,21,regions
+e,SegFormer-B0 / UAVid,long,short,0,1600,distant,weighted_pixel_cross_entropy,-0.0043638704699419766,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,0,local,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,0,distant,weighted_pixel_cross_entropy,0,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,50,local,weighted_pixel_cross_entropy,-0.011293651735676185,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,50,distant,weighted_pixel_cross_entropy,-0.011742645109604512,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,200,local,weighted_pixel_cross_entropy,0.021372363492403002,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,200,distant,weighted_pixel_cross_entropy,0.004956335450212157,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,800,local,weighted_pixel_cross_entropy,0.023180813595120395,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,800,distant,weighted_pixel_cross_entropy,0.020223547538210235,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,1600,local,weighted_pixel_cross_entropy,-0.012286438950381819,21,regions
+e,SegFormer-B0 / UAVid,long,short,1,1600,distant,weighted_pixel_cross_entropy,-0.024040153826631244,21,regions
+f,DeiT-Tiny / NYU Depth V2,short,long,42,0,local,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,0,distant,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,50,local,smooth_L1_on_log_depth,-0.0058506481582298875,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,50,distant,smooth_L1_on_log_depth,0.018169270362704992,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,200,local,smooth_L1_on_log_depth,0.002847767900675535,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,200,distant,smooth_L1_on_log_depth,0.025876805768348277,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,800,local,smooth_L1_on_log_depth,-0.016540175769478083,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,800,distant,smooth_L1_on_log_depth,0.013433765969239175,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,1600,local,smooth_L1_on_log_depth,-0.012425953056663275,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,42,1600,distant,smooth_L1_on_log_depth,0.011960385949350893,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,0,local,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,0,distant,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,50,local,smooth_L1_on_log_depth,0.00549844210036099,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,50,distant,smooth_L1_on_log_depth,0.01871368568390608,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,200,local,smooth_L1_on_log_depth,-0.005404659314081073,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,200,distant,smooth_L1_on_log_depth,-0.006953931064344943,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,800,local,smooth_L1_on_log_depth,0.002991588378790766,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,800,distant,smooth_L1_on_log_depth,0.012231130269356072,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,1600,local,smooth_L1_on_log_depth,-0.004798226873390377,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,0,1600,distant,smooth_L1_on_log_depth,0.002636180492118001,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,0,local,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,0,distant,smooth_L1_on_log_depth,0,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,50,local,smooth_L1_on_log_depth,0.004750423016957939,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,50,distant,smooth_L1_on_log_depth,0.01425952254794538,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,200,local,smooth_L1_on_log_depth,0.009043189464136958,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,200,distant,smooth_L1_on_log_depth,0.010778693482279778,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,800,local,smooth_L1_on_log_depth,-0.005570419714786112,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,800,distant,smooth_L1_on_log_depth,0.009685034165158868,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,1600,local,smooth_L1_on_log_depth,-0.01706794078927487,32,original_images
+f,DeiT-Tiny / NYU Depth V2,short,long,1,1600,distant,smooth_L1_on_log_depth,0.007201744825579226,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,0,local,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,0,distant,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,50,local,smooth_L1_on_log_depth,-0.0011224352638237178,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,50,distant,smooth_L1_on_log_depth,-0.010523144039325416,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,200,local,smooth_L1_on_log_depth,0.017741744290106,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,200,distant,smooth_L1_on_log_depth,-0.0012672835728153586,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,800,local,smooth_L1_on_log_depth,0.01203988102497533,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,800,distant,smooth_L1_on_log_depth,-0.010883409820962697,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,1600,local,smooth_L1_on_log_depth,0.015443469805177301,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,42,1600,distant,smooth_L1_on_log_depth,-0.016340640373528004,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,0,local,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,0,distant,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,50,local,smooth_L1_on_log_depth,-0.005364684155210853,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,50,distant,smooth_L1_on_log_depth,-0.003313464461825788,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,200,local,smooth_L1_on_log_depth,0.0036921892315149307,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,200,distant,smooth_L1_on_log_depth,-0.0030733004095964134,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,800,local,smooth_L1_on_log_depth,0.0010945736430585384,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,800,distant,smooth_L1_on_log_depth,-0.014369905344210565,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,1600,local,smooth_L1_on_log_depth,0.00947579403873533,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,0,1600,distant,smooth_L1_on_log_depth,-0.012319507077336311,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,0,local,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,0,distant,smooth_L1_on_log_depth,0,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,50,local,smooth_L1_on_log_depth,0.00876470166258514,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,50,distant,smooth_L1_on_log_depth,-0.006084063556045294,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,200,local,smooth_L1_on_log_depth,0.012710771639831364,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,200,distant,smooth_L1_on_log_depth,-0.003566073253750801,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,800,local,smooth_L1_on_log_depth,0.015330015157815069,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,800,distant,smooth_L1_on_log_depth,-0.005803285166621208,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,1600,local,smooth_L1_on_log_depth,0.010970834060572088,32,original_images
+g,DeiT-Tiny / NYU Depth V2,long,short,1,1600,distant,smooth_L1_on_log_depth,-0.013456978602334857,32,original_images

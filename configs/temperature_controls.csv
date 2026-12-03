@@ -1,0 +1,15 @@
+backbone,dataset,switch,seed,temperature
+segformer_b0,uavid,expansion,42,0.5
+deit_tiny,nyu_depth_v2,expansion,42,0.8
+deit_tiny,uavid,expansion,42,0.625
+hiera_tiny,nyu_depth_v2,expansion,42,2.0
+segformer_b0,deepglobe,expansion,42,1.6
+deit_tiny,ddad,expansion,42,0.625
+dinov2_l,nyu_depth_v2,expansion,42,2.0
+segformer_b0,uavid,restriction,42,1.0
+deit_tiny,nyu_depth_v2,restriction,42,1.25
+deit_tiny,uavid,restriction,42,1.25
+hiera_tiny,nyu_depth_v2,restriction,42,0.5
+segformer_b0,deepglobe,restriction,42,2.0
+deit_tiny,ddad,restriction,42,1.6
+dinov2_l,nyu_depth_v2,restriction,42,0.8

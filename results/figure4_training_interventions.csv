@@ -1,0 +1,37 @@
+panel,pair,starting_range,new_training_range,inference_range,seed,additional_updates,intervention,metric_unit,performance_loss_vs_matched_training,original_images,error_range,backward_range,reference_training_range
+i,SegFormer-B0 / UAVid,short,long,long,42,1600,error_from_original_range,mIoU_pp,15.95242763579967,70,short,long,long
+i,SegFormer-B0 / UAVid,short,long,long,42,1600,backward_at_original_range,mIoU_pp,14.765816882925847,70,long,short,long
+i,SegFormer-B0 / UAVid,short,long,long,42,1600,stop_distant_gradients,mIoU_pp,2.928310751958363,70,long,long,long
+i,SegFormer-B0 / UAVid,short,long,long,0,1600,error_from_original_range,mIoU_pp,14.044187245727336,70,short,long,long
+i,SegFormer-B0 / UAVid,short,long,long,0,1600,backward_at_original_range,mIoU_pp,13.745987319700282,70,long,short,long
+i,SegFormer-B0 / UAVid,short,long,long,0,1600,stop_distant_gradients,mIoU_pp,1.7575673242319567,70,long,long,long
+i,SegFormer-B0 / UAVid,short,long,long,1,1600,error_from_original_range,mIoU_pp,10.843772056278711,70,short,long,long
+i,SegFormer-B0 / UAVid,short,long,long,1,1600,backward_at_original_range,mIoU_pp,12.862663431423849,70,long,short,long
+i,SegFormer-B0 / UAVid,short,long,long,1,1600,stop_distant_gradients,mIoU_pp,2.0409807976481398,70,long,long,long
+j,SegFormer-B0 / UAVid,long,short,short,42,1600,error_from_original_range,mIoU_pp,20.448541269290782,70,long,short,short
+j,SegFormer-B0 / UAVid,long,short,short,42,1600,backward_at_original_range,mIoU_pp,12.039956721981671,70,short,long,short
+j,SegFormer-B0 / UAVid,long,short,short,42,1600,stop_distant_gradients,mIoU_pp,1.115251441896159,70,long,long,long
+j,SegFormer-B0 / UAVid,long,short,short,0,1600,error_from_original_range,mIoU_pp,17.9787456021145,70,long,short,short
+j,SegFormer-B0 / UAVid,long,short,short,0,1600,backward_at_original_range,mIoU_pp,11.706369685731898,70,short,long,short
+j,SegFormer-B0 / UAVid,long,short,short,0,1600,stop_distant_gradients,mIoU_pp,2.5741024185667816,70,long,long,long
+j,SegFormer-B0 / UAVid,long,short,short,1,1600,error_from_original_range,mIoU_pp,20.22724480291163,70,long,short,short
+j,SegFormer-B0 / UAVid,long,short,short,1,1600,backward_at_original_range,mIoU_pp,9.070667457139836,70,short,long,short
+j,SegFormer-B0 / UAVid,long,short,short,1,1600,stop_distant_gradients,mIoU_pp,0.023774579907320792,70,long,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,42,200,error_from_original_range,MAE_mm,52.098315209150314,32,short,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,42,200,backward_at_original_range,MAE_mm,69.10232687368989,32,long,short,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,42,200,stop_distant_gradients,MAE_mm,-9.164235088974237,32,long,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,0,200,error_from_original_range,MAE_mm,121.42493553670175,32,short,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,0,200,backward_at_original_range,MAE_mm,196.09567338488375,32,long,short,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,0,200,stop_distant_gradients,MAE_mm,46.1558113027557,32,long,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,1,200,error_from_original_range,MAE_mm,81.16988644365087,32,short,long,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,1,200,backward_at_original_range,MAE_mm,61.5551403121517,32,long,short,long
+k,DeiT-Tiny / NYU Depth V2,short,long,long,1,200,stop_distant_gradients,MAE_mm,-27.445752029436555,32,long,long,long
+l,DeiT-Tiny / NYU Depth V2,long,short,short,42,200,error_from_original_range,MAE_mm,170.384269207716,32,long,short,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,42,200,backward_at_original_range,MAE_mm,156.18577226996422,32,short,long,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,42,200,stop_distant_gradients,MAE_mm,6.694009527564049,32,long,long,long
+l,DeiT-Tiny / NYU Depth V2,long,short,short,0,200,error_from_original_range,MAE_mm,336.3827673454711,32,long,short,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,0,200,backward_at_original_range,MAE_mm,243.66869986855198,32,short,long,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,0,200,stop_distant_gradients,MAE_mm,0.8969451635972847,32,long,long,long
+l,DeiT-Tiny / NYU Depth V2,long,short,short,1,200,error_from_original_range,MAE_mm,147.62331430576359,32,long,short,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,1,200,backward_at_original_range,MAE_mm,186.65328583580887,32,short,long,short
+l,DeiT-Tiny / NYU Depth V2,long,short,short,1,200,stop_distant_gradients,MAE_mm,-18.634957556903366,32,long,long,long

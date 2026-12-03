@@ -1,0 +1,37 @@
+pair,training_range,method,candidate_pairs_involving_prediction,incorrect_orderings,selected_candidate,best_measured_candidate,selected_best_measured
+SegFormer-B0 / UAVid,short,hermite,12,0.0,local_narrow,local_narrow,1
+SegFormer-B0 / UAVid,short,linear,12,1.0,local_narrow,local_narrow,1
+SegFormer-B0 / UAVid,long,hermite,12,0.0,full,full,1
+SegFormer-B0 / UAVid,long,linear,12,2.0,partial75,full,0
+SegFormer-B0 / UAVid,mixed,hermite,12,0.0,partial25,partial25,1
+SegFormer-B0 / UAVid,mixed,linear,12,2.0,partial25,partial25,1
+DeiT-Tiny / UAVid,short,hermite,12,0.0,local_narrow,local_narrow,1
+DeiT-Tiny / UAVid,short,linear,12,1.0,partial25,local_narrow,0
+DeiT-Tiny / UAVid,long,hermite,12,0.0,full,full,1
+DeiT-Tiny / UAVid,long,linear,12,2.0,partial75,full,0
+DeiT-Tiny / UAVid,mixed,hermite,12,0.0,partial50,partial50,1
+DeiT-Tiny / UAVid,mixed,linear,12,1.0,partial50,partial50,1
+SegFormer-B0 / DeepGlobe,short,hermite,12,0.0,local_narrow,local_narrow,1
+SegFormer-B0 / DeepGlobe,short,linear,12,0.0,local_narrow,local_narrow,1
+SegFormer-B0 / DeepGlobe,long,hermite,12,0.0,full,full,1
+SegFormer-B0 / DeepGlobe,long,linear,12,0.0,full,full,1
+SegFormer-B0 / DeepGlobe,mixed,hermite,12,0.0,local_narrow,local_narrow,1
+SegFormer-B0 / DeepGlobe,mixed,linear,12,0.0,local_narrow,local_narrow,1
+DeiT-Tiny / NYU Depth V2,short,hermite,12,0.0,local_narrow,local_narrow,1
+DeiT-Tiny / NYU Depth V2,short,linear,12,2.0,partial25,local_narrow,0
+DeiT-Tiny / NYU Depth V2,long,hermite,12,0.0,full,full,1
+DeiT-Tiny / NYU Depth V2,long,linear,12,0.0,full,full,1
+DeiT-Tiny / NYU Depth V2,mixed,hermite,12,0.0,full,full,1
+DeiT-Tiny / NYU Depth V2,mixed,linear,12,0.0,full,full,1
+Hiera-Tiny / NYU Depth V2,short,hermite,12,0.0,local_narrow,local_narrow,1
+Hiera-Tiny / NYU Depth V2,short,linear,12,0.0,local_narrow,local_narrow,1
+Hiera-Tiny / NYU Depth V2,long,hermite,12,0.0,full,full,1
+Hiera-Tiny / NYU Depth V2,long,linear,12,0.0,full,full,1
+Hiera-Tiny / NYU Depth V2,mixed,hermite,12,0.0,partial25,partial25,1
+Hiera-Tiny / NYU Depth V2,mixed,linear,12,3.0,partial50,partial25,0
+DeiT-Tiny / DDAD,short,hermite,12,0.0,local_narrow,local_narrow,1
+DeiT-Tiny / DDAD,short,linear,12,0.0,local_narrow,local_narrow,1
+DeiT-Tiny / DDAD,long,hermite,12,0.0,full,full,1
+DeiT-Tiny / DDAD,long,linear,12,0.0,full,full,1
+DeiT-Tiny / DDAD,mixed,hermite,12,0.0,full,full,1
+DeiT-Tiny / DDAD,mixed,linear,12,3.0,partial75,full,0

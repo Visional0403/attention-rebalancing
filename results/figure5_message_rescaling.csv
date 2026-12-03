@@ -1,0 +1,45 @@
+panel,pair,switch,training_range,seed,rescaled_gain_percent_of_larger_fixed_range_loss,shifted_gain_percent_of_larger_fixed_range_loss,diagnostic_inputs
+m,SegFormer-B0 / UAVid,expansion,short,42,43.91879390677292,-4.904584632020667,14
+m,SegFormer-B0 / UAVid,expansion,short,0,55.299767701878864,9.366656205606986,14
+m,SegFormer-B0 / UAVid,expansion,short,1,47.24888029515829,4.279848910893971,14
+m,DeiT-Tiny / UAVid,expansion,short,42,36.166248830745104,-11.909900605038649,14
+m,SegFormer-B0 / DeepGlobe,expansion,short,42,3.016982704538565,0.0006804672152907567,14
+m,DeiT-Tiny / NYU Depth V2,expansion,short,42,28.922962058836127,-25.63392137785941,14
+m,DeiT-Tiny / NYU Depth V2,expansion,short,0,40.867869311059,-26.74822182487879,14
+m,DeiT-Tiny / NYU Depth V2,expansion,short,1,66.79179188071319,-0.5298689425529891,14
+m,Hiera-Tiny / NYU Depth V2,expansion,short,42,-39.173103587483375,-91.05664084362024,14
+m,DeiT-Tiny / DDAD,expansion,short,42,34.578162027714974,-9.292710428174555,14
+m,DINOv2-L / NYU,expansion,short,42,87.62006942043298,51.873225121859065,14
+n,SegFormer-B0 / UAVid,restriction,long,42,14.554036815059515,1.0082384824595103,14
+n,SegFormer-B0 / UAVid,restriction,long,0,13.41445053502143,2.211230566352108,14
+n,SegFormer-B0 / UAVid,restriction,long,1,12.982030018163831,0.48917100922643697,14
+n,DeiT-Tiny / UAVid,restriction,long,42,35.65443312804739,-20.27354113415351,14
+n,SegFormer-B0 / DeepGlobe,restriction,long,42,60.954965679699505,16.255654442582294,14
+n,DeiT-Tiny / NYU Depth V2,restriction,long,42,32.037038777824215,17.87085722326501,14
+n,DeiT-Tiny / NYU Depth V2,restriction,long,0,49.859374916023775,21.750994762830707,14
+n,DeiT-Tiny / NYU Depth V2,restriction,long,1,37.35758591819221,14.799693080031975,14
+n,Hiera-Tiny / NYU Depth V2,restriction,long,42,9.760526803618328,10.65848365077691,14
+n,DeiT-Tiny / DDAD,restriction,long,42,5.103127204049561,0.06926260875056617,14
+n,DINOv2-L / NYU,restriction,long,42,2.8214694507423586,2.1186240640878293,14
+o,SegFormer-B0 / UAVid,expansion,mixed,42,-11.43536352885349,2.4649799010126707,14
+o,SegFormer-B0 / UAVid,expansion,mixed,0,-15.83855065791029,-1.6291277228200312,14
+o,SegFormer-B0 / UAVid,expansion,mixed,1,-13.425441307081382,1.633644820169955,14
+o,DeiT-Tiny / UAVid,expansion,mixed,42,-33.02598939898295,-11.209840989505205,14
+o,SegFormer-B0 / DeepGlobe,expansion,mixed,42,-0.9222444324194732,-0.6215902274904564,14
+o,DeiT-Tiny / NYU Depth V2,expansion,mixed,42,-11.171647340723023,-1.9581166704914699,14
+o,DeiT-Tiny / NYU Depth V2,expansion,mixed,0,-32.79115427710138,-33.10838332889773,14
+o,DeiT-Tiny / NYU Depth V2,expansion,mixed,1,-41.38033904153508,-20.201818526591158,14
+o,Hiera-Tiny / NYU Depth V2,expansion,mixed,42,-140.1201986481582,-89.54290035576648,14
+o,DeiT-Tiny / DDAD,expansion,mixed,42,-9.252544203724938,-3.2976247798629332,14
+o,DINOv2-L / NYU,expansion,mixed,42,-183.05731573872316,-137.680697054533,14
+p,SegFormer-B0 / UAVid,restriction,mixed,42,-3.6913229771320073,0.1907804951108622,14
+p,SegFormer-B0 / UAVid,restriction,mixed,0,-0.03905203723351332,1.2078577195096392,14
+p,SegFormer-B0 / UAVid,restriction,mixed,1,-2.234575592313903,0.0373117977066093,14
+p,DeiT-Tiny / UAVid,restriction,mixed,42,-25.0402236128421,-13.043297382408005,14
+p,SegFormer-B0 / DeepGlobe,restriction,mixed,42,-19.11443268133066,-21.24892809149122,14
+p,DeiT-Tiny / NYU Depth V2,restriction,mixed,42,-17.01526372660685,-2.1019929085873374,14
+p,DeiT-Tiny / NYU Depth V2,restriction,mixed,0,-20.07240990680855,-5.9093084655676416,14
+p,DeiT-Tiny / NYU Depth V2,restriction,mixed,1,-24.82881993543097,-8.127173186103985,14
+p,Hiera-Tiny / NYU Depth V2,restriction,mixed,42,-9.100412369619741,-6.547578135519287,14
+p,DeiT-Tiny / DDAD,restriction,mixed,42,-1.460438445853846,-1.424987507585064,14
+p,DINOv2-L / NYU,restriction,mixed,42,-0.9800650108140326,-1.0221165331676472,14

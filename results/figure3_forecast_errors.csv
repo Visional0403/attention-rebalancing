@@ -1,0 +1,111 @@
+panel,pair,training_range,seed,method,metric,mean_absolute_score_error,error_percent_of_secant
+g,SegFormer-B0 / UAVid,short,42,secant,mIoU_percent,0.145050997149216,100.0
+g,SegFormer-B0 / UAVid,short,42,quadratic,mIoU_percent,0.108868920632327,75.0556168327006
+g,SegFormer-B0 / UAVid,short,42,spline,mIoU_percent,0.09200327688147603,63.428227788624554
+g,SegFormer-B0 / UAVid,short,42,cut,mIoU_percent,0.1398846982504356,96.4382879123087
+g,SegFormer-B0 / UAVid,short,42,hermite,mIoU_percent,0.014901577751174955,10.273336994605762
+g,SegFormer-B0 / UAVid,short,0,secant,mIoU_percent,0.1447600671714066600,100.0
+g,SegFormer-B0 / UAVid,short,0,quadratic,mIoU_percent,0.0908540927547302200,62.76184760756724
+g,SegFormer-B0 / UAVid,short,0,spline,mIoU_percent,0.0887942358788473800,61.33890209770932
+g,SegFormer-B0 / UAVid,short,0,cut,mIoU_percent,0.117479623058888700,81.15471714985053
+g,SegFormer-B0 / UAVid,short,0,hermite,mIoU_percent,0.00550974711634177900,3.8061236251139823
+g,SegFormer-B0 / UAVid,short,1,secant,mIoU_percent,0.0247085063095092700,100.0
+g,SegFormer-B0 / UAVid,short,1,quadratic,mIoU_percent,0.129695044361455300,524.9003834422039
+g,SegFormer-B0 / UAVid,short,1,spline,mIoU_percent,0.093582575571474200,378.7463896004842
+g,SegFormer-B0 / UAVid,short,1,cut,mIoU_percent,0.03343767357447957600,135.32859152077037
+g,SegFormer-B0 / UAVid,short,1,hermite,mIoU_percent,0.00692285554076410600,28.01810621024788
+h,SegFormer-B0 / UAVid,long,42,secant,mIoU_percent,0.21845733503592335,100.0
+h,SegFormer-B0 / UAVid,long,42,quadratic,mIoU_percent,0.07320428874032991,33.509650169582144
+h,SegFormer-B0 / UAVid,long,42,spline,mIoU_percent,0.1073090074938321,49.12126547556121
+h,SegFormer-B0 / UAVid,long,42,cut,mIoU_percent,0.053999711970821096,24.718653627236332
+h,SegFormer-B0 / UAVid,long,42,hermite,mIoU_percent,0.027843913888350613,12.745698780849786
+h,SegFormer-B0 / UAVid,long,0,secant,mIoU_percent,0.245363024876113500,100.0
+h,SegFormer-B0 / UAVid,long,0,quadratic,mIoU_percent,0.194731596041142200,79.36468672876214
+h,SegFormer-B0 / UAVid,long,0,spline,mIoU_percent,0.20164314829881900,82.18155461713552
+h,SegFormer-B0 / UAVid,long,0,cut,mIoU_percent,0.0755660628966509100,30.7976570368763
+h,SegFormer-B0 / UAVid,long,0,hermite,mIoU_percent,0.02126108713831342800,8.66515529348743
+h,SegFormer-B0 / UAVid,long,1,secant,mIoU_percent,0.1733041117612660300,100.0
+h,SegFormer-B0 / UAVid,long,1,quadratic,mIoU_percent,0.0374774828383717100,21.62527043212834
+h,SegFormer-B0 / UAVid,long,1,spline,mIoU_percent,0.0592984634184917600,34.21642038140329
+h,SegFormer-B0 / UAVid,long,1,cut,mIoU_percent,0.06419835985500,37.043760360075034
+h,SegFormer-B0 / UAVid,long,1,hermite,mIoU_percent,0.00901183282182305100,5.200010969293818
+g,DeiT-Tiny / UAVid,short,42,secant,mIoU_percent,0.9866038910538606,100.0
+g,DeiT-Tiny / UAVid,short,42,quadratic,mIoU_percent,0.9338395683312548,94.65192432332245
+g,DeiT-Tiny / UAVid,short,42,spline,mIoU_percent,0.9598940231647735,97.29274654891574
+g,DeiT-Tiny / UAVid,short,42,cut,mIoU_percent,1.085222491178957,109.99576436088803
+g,DeiT-Tiny / UAVid,short,42,hermite,mIoU_percent,0.11748890557573688,11.908417009205058
+h,DeiT-Tiny / UAVid,long,42,secant,mIoU_percent,0.8806855674151848,100.0
+h,DeiT-Tiny / UAVid,long,42,quadratic,mIoU_percent,0.2096966418943964,23.810614100314687
+h,DeiT-Tiny / UAVid,long,42,spline,mIoU_percent,0.2847070777443985,32.32789184680462
+h,DeiT-Tiny / UAVid,long,42,cut,mIoU_percent,0.23820423273149238,27.04759127944184
+h,DeiT-Tiny / UAVid,long,42,hermite,mIoU_percent,0.05851282296496052,6.644008387317605
+g,SegFormer-B0 / DeepGlobe,short,42,secant,mIoU_percent,0.24120134109709745,100.0
+g,SegFormer-B0 / DeepGlobe,short,42,quadratic,mIoU_percent,0.07227849479790827,29.96604184253354
+g,SegFormer-B0 / DeepGlobe,short,42,spline,mIoU_percent,0.11325970237287386,46.95649777804523
+g,SegFormer-B0 / DeepGlobe,short,42,cut,mIoU_percent,0.10428692373562676,43.2364609837079
+g,SegFormer-B0 / DeepGlobe,short,42,hermite,mIoU_percent,0.01268776007905359,5.2602361252817555
+h,SegFormer-B0 / DeepGlobe,long,42,secant,mIoU_percent,1.2553425519344277,100.0
+h,SegFormer-B0 / DeepGlobe,long,42,quadratic,mIoU_percent,1.5243078051075862,121.42564615201601
+h,SegFormer-B0 / DeepGlobe,long,42,spline,mIoU_percent,1.32633144397232,105.6549419063746
+h,SegFormer-B0 / DeepGlobe,long,42,cut,mIoU_percent,0.7906937619137047,62.98629491171795
+h,SegFormer-B0 / DeepGlobe,long,42,hermite,mIoU_percent,0.6606338153428446,52.62578045528983
+g,DeiT-Tiny / NYU Depth V2,short,42,secant,mae_m,0.005281637716740076,99.99999999999999
+g,DeiT-Tiny / NYU Depth V2,short,42,quadratic,mae_m,0.0008349787358786498,15.809087647799025
+g,DeiT-Tiny / NYU Depth V2,short,42,spline,mae_m,0.0019480494621867822,36.883435908761165
+g,DeiT-Tiny / NYU Depth V2,short,42,cut,mae_m,0.002653081784836267,50.23218037896393
+g,DeiT-Tiny / NYU Depth V2,short,42,hermite,mae_m,0.0003115530596665278,5.898796478960774
+g,DeiT-Tiny / NYU Depth V2,short,0,secant,mae_m,0.006675618258911192,100.0
+g,DeiT-Tiny / NYU Depth V2,short,0,quadratic,mae_m,0.003930520719908001,58.87875201163881
+g,DeiT-Tiny / NYU Depth V2,short,0,spline,mae_m,0.001849293312847694,27.702202869061566
+g,DeiT-Tiny / NYU Depth V2,short,0,cut,mae_m,0.007239037226247302,108.43995185890101
+g,DeiT-Tiny / NYU Depth V2,short,0,hermite,mae_m,0.0005148307609993547,7.712106070656662
+g,DeiT-Tiny / NYU Depth V2,short,1,secant,mae_m,0.0061458524301451906,100.00000000000001
+g,DeiT-Tiny / NYU Depth V2,short,1,quadratic,mae_m,0.0023162168251615878,37.68747869377119
+g,DeiT-Tiny / NYU Depth V2,short,1,spline,mae_m,0.0025744380091782815,41.88903066645
+g,DeiT-Tiny / NYU Depth V2,short,1,cut,mae_m,0.004192797662187039,68.22158048607731
+g,DeiT-Tiny / NYU Depth V2,short,1,hermite,mae_m,0.00039039506093101195,6.3521710839677485
+h,DeiT-Tiny / NYU Depth V2,long,42,secant,mae_m,0.005221892786526558,100.00000000000001
+h,DeiT-Tiny / NYU Depth V2,long,42,quadratic,mae_m,0.004360393483571062,83.50216409692818
+h,DeiT-Tiny / NYU Depth V2,long,42,spline,mae_m,0.004403436447446354,84.32644306309828
+h,DeiT-Tiny / NYU Depth V2,long,42,cut,mae_m,0.002068619289503637,39.61435774478279
+h,DeiT-Tiny / NYU Depth V2,long,42,hermite,mae_m,0.000317723882458279,6.08445817344364
+h,DeiT-Tiny / NYU Depth V2,long,0,secant,mae_m,0.004300484559523005,100.0
+h,DeiT-Tiny / NYU Depth V2,long,0,quadratic,mae_m,0.003445701041948482,80.12355338698548
+h,DeiT-Tiny / NYU Depth V2,long,0,spline,mae_m,0.003289787953732831,76.49807616325272
+h,DeiT-Tiny / NYU Depth V2,long,0,cut,mae_m,0.0020440717710254047,47.531196606647654
+h,DeiT-Tiny / NYU Depth V2,long,0,hermite,mae_m,0.00019782091016976033,4.599967920631297
+h,DeiT-Tiny / NYU Depth V2,long,1,secant,mae_m,0.004341506137471807,100.0
+h,DeiT-Tiny / NYU Depth V2,long,1,quadratic,mae_m,0.004676142136340808,107.70783198901269
+h,DeiT-Tiny / NYU Depth V2,long,1,spline,mae_m,0.004288123095470345,98.77040270562537
+h,DeiT-Tiny / NYU Depth V2,long,1,cut,mae_m,0.002375688399681386,54.720374092683485
+h,DeiT-Tiny / NYU Depth V2,long,1,hermite,mae_m,0.0003552482055723394,8.182602864618117
+g,Hiera-Tiny / NYU Depth V2,short,42,secant,mae_m,0.01602902267241907,100.0
+g,Hiera-Tiny / NYU Depth V2,short,42,quadratic,mae_m,0.020520240914538607,128.01928934723836
+g,Hiera-Tiny / NYU Depth V2,short,42,spline,mae_m,0.01916528346585525,119.56613860702001
+g,Hiera-Tiny / NYU Depth V2,short,42,cut,mae_m,0.033172510935469024,206.95279814251265
+g,Hiera-Tiny / NYU Depth V2,short,42,hermite,mae_m,0.003245172503323457,20.24560429942733
+h,Hiera-Tiny / NYU Depth V2,long,42,secant,mae_m,0.005766831723535648,100.0
+h,Hiera-Tiny / NYU Depth V2,long,42,quadratic,mae_m,0.005952155499377221,103.21361511356795
+h,Hiera-Tiny / NYU Depth V2,long,42,spline,mae_m,0.005784292720425466,100.30278318714512
+h,Hiera-Tiny / NYU Depth V2,long,42,cut,mae_m,0.0009378127199334285,16.262182856940637
+h,Hiera-Tiny / NYU Depth V2,long,42,hermite,mae_m,0.0002779172264927299,4.819235930857692
+g,DeiT-Tiny / DDAD,short,42,secant,mae_m,0.27090176096406804,100.0
+g,DeiT-Tiny / DDAD,short,42,quadratic,mae_m,0.1535213923799228,56.67050366656185
+g,DeiT-Tiny / DDAD,short,42,spline,mae_m,0.10191884198772883,37.62206699027223
+g,DeiT-Tiny / DDAD,short,42,cut,mae_m,0.6724132430740668,248.21294652390785
+g,DeiT-Tiny / DDAD,short,42,hermite,mae_m,0.03637020332956231,13.425606094301616
+h,DeiT-Tiny / DDAD,long,42,secant,mae_m,0.08763081602821954,100.0
+h,DeiT-Tiny / DDAD,long,42,quadratic,mae_m,0.10864056967530167,123.97530298053645
+h,DeiT-Tiny / DDAD,long,42,spline,mae_m,0.102061822875392,116.46795899119013
+h,DeiT-Tiny / DDAD,long,42,cut,mae_m,0.07170014235284583,81.8206945941898
+h,DeiT-Tiny / DDAD,long,42,hermite,mae_m,0.00641019627304984,7.315002374262474
+g,DINOv2-L / NYU,short,42,secant,mae_m,0.021192485829740454,100.0
+g,DINOv2-L / NYU,short,42,quadratic,mae_m,0.019999192160420426,94.369260506262
+g,DINOv2-L / NYU,short,42,spline,mae_m,0.02108418972903056,99.4889882122374
+g,DINOv2-L / NYU,short,42,cut,mae_m,0.011755136157680701,55.468415796622324
+g,DINOv2-L / NYU,short,42,hermite,mae_m,0.003066609220604727,14.470266703216117
+h,DINOv2-L / NYU,long,42,secant,mae_m,0.0029660533085674318,100.0
+h,DINOv2-L / NYU,long,42,quadratic,mae_m,0.0029002945337581187,97.78295371093402
+h,DINOv2-L / NYU,long,42,spline,mae_m,0.0028406057996431533,95.77055784661982
+h,DINOv2-L / NYU,long,42,cut,mae_m,0.0016125055188361687,54.365358646065246
+h,DINOv2-L / NYU,long,42,hermite,mae_m,0.00010270652108577971,3.4627334845638944

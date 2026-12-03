@@ -1,0 +1,397 @@
+panel,pair,switch,seed,original_images,valid_pixels,gap_unit,original_gap,condition,transfer_towards_training_percent,original_loss_recovered_percent
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,0,0
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,10,29.476515912570243
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,20,51.48831177827425
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,30,68.7859165065508
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,40,83.18649024230906
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,50,93.77802634795952
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,60,99.79518145238094
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,70,102.42033492573185
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,80,102.97359955031537
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,90,102.05571892595299
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,query_specific,100,100.00517817817885
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,10,29.75984809318939
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,20,51.73424846888099
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,30,68.87775128066686
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,40,83.11136000868902
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,50,93.46115365232869
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,60,99.59777432156689
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,70,102.38239871930472
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,80,103.02506291438105
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,blockwise_cap,90,102.24417319191491
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,network_wide_cap,50,93.22031166165607
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,network_wide_cap,80,103.08597145284524
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,aligned_distant_message,50,93.7854257880477
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,displaced_distant_message,50,76.65153058769448
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,aligned_distant_message,80,102.97477558186847
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,displaced_distant_message,80,99.65945531519046
+c,SegFormer-B0 / UAVid,expansion,42,70,597196800,pp,9.636776189902932,temperature_only,,-1.5803111329546613
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,0,0
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,10,16.715551758723883
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,20,32.238594611237076
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,30,46.789792064373124
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,40,59.83137659753774
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,50,71.29324840460342
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,60,81.45511724246029
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,70,89.49127706146868
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,80,95.65535363546425
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,90,99.30669188508257
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,query_specific,100,100
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,10,19.890947225470843
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,20,35.52688996967662
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,30,49.37739842506959
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,40,61.854905056219
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,50,72.86241688224267
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,60,82.43587652086447
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,70,90.2502545156799
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,80,96.05683731075122
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,blockwise_cap,90,99.56391216978915
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,network_wide_cap,50,73.04039923355266
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,network_wide_cap,80,96.11120961453722
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,aligned_distant_message,50,71.30561605495272
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,displaced_distant_message,50,34.70782352245816
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,aligned_distant_message,80,95.65079159250978
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,displaced_distant_message,80,-46.29593233600515
+j,SegFormer-B0 / UAVid,restriction,42,70,597196800,pp,6.719032116477379,temperature_only,,0.0
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,0,0
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,10,10.889628649139079
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,20,22.864681402161178
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,30,35.442759133756574
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,40,48.36870920263227
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,50,61.48953800208768
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,60,74.88365351832915
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,70,87.5901964013158
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,80,98.27587528667347
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,90,103.68226378611516
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,query_specific,100,100.0
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,10,10.51642588004721
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,20,21.8440077301372
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,30,33.66123804069242
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,40,45.37164643966619
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,50,56.223256812847495
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,60,66.87838716152578
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,70,78.49155955119322
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,80,90.03226823925651
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,blockwise_cap,90,99.83928774357182
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,network_wide_cap,50,52.56306407919308
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,network_wide_cap,80,86.63408342662389
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,aligned_distant_message,50,61.42558290860359
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,displaced_distant_message,50,-23.23740319835344
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,aligned_distant_message,80,98.26076774235335
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,displaced_distant_message,80,85.32067367284851
+d,DeiT-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.10572325828539009,temperature_only,,-23.603687707366877
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,0,0
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,10,13.065114601969652
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,20,26.442989975305817
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,30,40.051256320974645
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,40,53.661185861260336
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,50,66.72259055994101
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,60,78.65792821926063
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,70,88.68090237729017
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,80,95.87115682282906
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,90,99.64030727686703
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,query_specific,100,100
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,10,22.530448061126194
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,20,36.035484033301685
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,30,47.87961998449474
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,40,60.4937657510736
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,50,72.57862164318298
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,60,82.94748249644101
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,70,91.17122308769456
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,80,96.88637716531827
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,blockwise_cap,90,99.76882516949664
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,network_wide_cap,50,69.83623352742934
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,network_wide_cap,80,96.61247680253642
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,aligned_distant_message,50,66.73594089099095
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,displaced_distant_message,50,39.58100077236447
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,aligned_distant_message,80,95.8693716945154
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,displaced_distant_message,80,24.215208752336686
+k,DeiT-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.2841020993937819,temperature_only,,6.012966632733067
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,0,0
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,10,16.67049648051312
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,20,33.19945644078495
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,30,49.62895917666214
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,40,65.14932719694988
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,50,78.72223524356676
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,60,89.40221728048982
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,70,97.14834793224635
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,80,101.09390634408246
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,90,101.60527163334284
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,query_specific,100,100.0
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,10,17.454868686563984
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,20,34.693562979250544
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,30,50.754739949020184
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,40,65.33673248208305
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,50,77.87334179704332
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,60,88.29319533094385
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,70,95.90605274005296
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,80,100.45100138636438
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,blockwise_cap,90,101.79679391753128
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,network_wide_cap,50,79.1489127820184
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,network_wide_cap,80,101.92989211766962
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,aligned_distant_message,50,78.75084350460115
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,displaced_distant_message,50,8.730174261769932
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,aligned_distant_message,80,101.06918494035887
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,displaced_distant_message,80,95.22683170196002
+e,DeiT-Tiny / UAVid,expansion,42,70,597196800,pp,12.532578281469988,temperature_only,,16.59736785226375
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,0,0
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,10,17.820763980460082
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,20,33.69206469932954
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,30,47.88270117487156
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,40,60.89046563537824
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,50,72.93343346911382
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,60,83.41030603806874
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,70,91.75931329202496
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,80,97.53622175790359
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,90,100.34949966667124
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,query_specific,100,100
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,10,23.07856803713984
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,20,38.79426158560477
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,30,52.54363926626575
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,40,65.26094921593635
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,50,76.5143461041454
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,60,85.77171282050273
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,70,93.14913388703143
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,80,98.17957711384311
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,blockwise_cap,90,100.68019253548059
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,network_wide_cap,50,76.66252066558137
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,network_wide_cap,80,98.42238776171841
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,aligned_distant_message,50,72.92923501322254
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,displaced_distant_message,50,42.07439939739891
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,aligned_distant_message,80,97.51421287690675
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,displaced_distant_message,80,-61.03073174465243
+l,DeiT-Tiny / UAVid,restriction,42,70,597196800,pp,12.982721440963452,temperature_only,,4.384985241317113
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,0,0
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,10,10.636862802155903
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,20,23.300131634830514
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,30,37.533657768624884
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,40,52.474202296516346
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,50,67.1262669427817
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,60,81.10737236476271
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,70,92.43768639356583
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,80,99.26393730355137
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,90,101.49348552596844
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,query_specific,100,100.0
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,10,9.03084895016802
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,20,19.828705469090526
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,30,32.32249222860519
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,40,45.988014061832324
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,50,59.92138491101272
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,60,73.13743771458995
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,70,84.99277475472933
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,80,94.14712891525323
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,blockwise_cap,90,99.66710640146955
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,network_wide_cap,50,58.51018829178759
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,network_wide_cap,80,92.74682389024575
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,aligned_distant_message,50,67.13476443349313
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,displaced_distant_message,50,79.1719473592575
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,aligned_distant_message,80,99.26339154329513
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,displaced_distant_message,80,100.6803169566656
+f,Hiera-Tiny / NYU Depth V2,expansion,42,654,200908800,m,0.4843205745276581,temperature_only,,29.71321375310032
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,0,0
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,10,11.351490915434978
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,20,23.847988937128722
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,30,37.2859027764605
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,40,51.17823585920411
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,50,64.79837478240859
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,60,77.17055024025157
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,70,87.36087485674844
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,80,94.73680579310292
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,90,98.95376489412982
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,query_specific,100,100
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,10,21.429903547144676
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,20,37.24650343019632
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,30,51.193204799939366
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,40,63.64914910638083
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,50,74.55237803171971
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,60,83.83492634448966
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,70,91.21059575516166
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,80,96.51000637255508
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,blockwise_cap,90,99.47069392529878
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,network_wide_cap,50,76.39005264932658
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,network_wide_cap,80,97.23749876002678
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,aligned_distant_message,50,64.79689399633396
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,displaced_distant_message,50,44.25319248396728
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,aligned_distant_message,80,94.73495825476957
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,displaced_distant_message,80,43.317253738374376
+m,Hiera-Tiny / NYU Depth V2,restriction,42,654,200908800,m,0.28066981729429186,temperature_only,,2.319067704209419
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,0,0
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,10,20.18391029625289
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,20,40.52467959435134
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,30,65.28627041187968
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,40,83.49436628697433
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,50,94.42422156592042
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,60,99.74029329688548
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,70,103.00464826764481
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,80,104.01548364753253
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,90,102.59765127832303
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,query_specific,100,100.0
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,10,20.985022947900102
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,20,42.27824424629727
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,30,67.52977318845137
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,40,86.20358627129951
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,50,97.95207797464549
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,60,104.3126320948172
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,70,107.08178063831583
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,80,107.81425301676343
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,blockwise_cap,90,106.24925533201397
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,network_wide_cap,50,97.67454997670002
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,network_wide_cap,80,107.6574153296931
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,aligned_distant_message,50,94.42649404796913
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,displaced_distant_message,50,-15.667066390532872
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,aligned_distant_message,80,104.05404293751717
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,displaced_distant_message,80,83.11928905318487
+g,SegFormer-B0 / DeepGlobe,expansion,42,160,958807097,pp,2.198607552830822,temperature_only,,-56.19585353039734
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,0,0
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,10,6.526280363049037
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,20,14.530100749026323
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,30,22.86930630324947
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,40,38.65595841276657
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,50,55.199229002369655
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,60,69.0939859612115
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,70,80.50722070917581
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,80,89.5610567856499
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,90,95.79973326508949
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,query_specific,100,100
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,10,9.357532136393699
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,20,17.588686723774213
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,30,26.24009826061281
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,40,47.09590173553379
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,50,59.42139184859543
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,60,73.04302821379169
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,70,83.08079508653951
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,80,90.67052284137644
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,blockwise_cap,90,96.51789248721575
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,network_wide_cap,50,59.89841087739259
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,network_wide_cap,80,90.74056592429676
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,aligned_distant_message,50,55.166162514949086
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,displaced_distant_message,50,18.73666781716705
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,aligned_distant_message,80,89.55080791106457
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,displaced_distant_message,80,16.156546064002743
+n,SegFormer-B0 / DeepGlobe,restriction,42,160,958807097,pp,18.547534202747585,temperature_only,,-8.86790560699156
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,0,0
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,10,3.8583982542615627
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,20,8.108661236177348
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,30,13.132821124038504
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,40,19.630949681421587
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,50,28.331327777836137
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,60,39.99307500696478
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,70,55.10091474903374
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,80,73.08598365488974
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,90,90.49910542430732
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,query_specific,100,100.0
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,10,3.290662616718412
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,20,7.053560619869321
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,30,11.515210034610131
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,40,17.170026336984858
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,50,24.602476517220676
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,60,34.50983337175158
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,70,47.60253585896911
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,80,64.33154048771544
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,blockwise_cap,90,83.90915175079745
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,network_wide_cap,50,24.726571241490966
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,network_wide_cap,80,64.67752399595014
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,aligned_distant_message,50,28.329881899393992
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,displaced_distant_message,50,2.838600117743829
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,aligned_distant_message,80,73.08603736406604
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,displaced_distant_message,80,46.55539016624155
+h,DeiT-Tiny / DDAD,expansion,42,215,5192728,m,12.70194152339905,temperature_only,,8.32705873885718
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,0,0
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,10,9.41998177569161
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,20,20.019656149070553
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,30,31.477311798086486
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,40,43.376993306700406
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,50,55.31016172681828
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,60,67.04448403647312
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,70,78.3120459307251
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,80,88.47111200442708
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,90,96.23287197748701
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,query_specific,100,100
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,10,11.283659910848842
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,20,22.42266839657016
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,30,33.82386481309052
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,40,45.27269785198522
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,50,56.62735799430746
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,60,67.7812236005567
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,70,78.6018589907468
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,80,88.472452815676
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,blockwise_cap,90,96.1883297481251
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,network_wide_cap,50,57.33607457508306
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,network_wide_cap,80,89.10875386538984
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,aligned_distant_message,50,55.3039506270495
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,displaced_distant_message,50,14.35298374401014
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,aligned_distant_message,80,88.46289104235169
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,displaced_distant_message,80,-12.918517320854072
+o,DeiT-Tiny / DDAD,restriction,42,215,5192728,m,10.110194663246192,temperature_only,,3.6541187987440606
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,0,0.0
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,10,4.674399200142792
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,20,10.672318273079215
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,30,18.55574795265804
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,40,28.686385434532014
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,50,41.250227890337605
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,60,56.44352917412873
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,70,73.7303029364259
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,80,89.45194706469509
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,90,98.73671355084122
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,query_specific,100,100.0
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,blockwise_cap,50,35.66918100580484
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,blockwise_cap,80,78.44637082975783
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,network_wide_cap,50,34.723463970830196
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,network_wide_cap,80,75.49465637665182
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,aligned_distant_message,50,41.25074708416434
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,displaced_distant_message,50,51.147670910379546
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,aligned_distant_message,80,89.4554068097744
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,displaced_distant_message,80,94.9329521552705
+i,DINOv2-L / NYU,expansion,42,654,200908800,m,0.7270901091584823,temperature_only,,3.9994850373940753
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,0,0.0
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,10,14.270438354988729
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,20,29.003521900275288
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,30,43.72678489540585
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,40,57.75586182988349
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,50,70.3516230828864
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,60,80.93597708275277
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,70,89.24862340389153
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,80,95.13805937864724
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,90,98.7003358793836
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,query_specific,100,100.0
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,blockwise_cap,50,77.21516649944289
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,blockwise_cap,80,95.9401452628266
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,network_wide_cap,50,73.183565696963
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,network_wide_cap,80,95.07581411812761
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,aligned_distant_message,50,70.35904725957467
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,displaced_distant_message,50,6.022657489765024
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,aligned_distant_message,80,95.12833711648229
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,displaced_distant_message,80,-23.36134411135372
+p,DINOv2-L / NYU,restriction,42,654,200908800,m,0.27895779329608417,temperature_only,,1.8195724535113433
+c,SegFormer-B0 / UAVid,expansion,0,70,597196800,pp,11.760066226789368,aligned_distant_message,50,91.20887724348097
+c,SegFormer-B0 / UAVid,expansion,0,70,597196800,pp,11.760066226789368,displaced_distant_message,50,72.62319260877219
+c,SegFormer-B0 / UAVid,expansion,0,70,597196800,pp,11.760066226789368,aligned_distant_message,80,101.23859830314902
+c,SegFormer-B0 / UAVid,expansion,0,70,597196800,pp,11.760066226789368,displaced_distant_message,80,97.09441830306346
+j,SegFormer-B0 / UAVid,restriction,0,70,597196800,pp,5.53855493202744,aligned_distant_message,50,73.81709017098605
+j,SegFormer-B0 / UAVid,restriction,0,70,597196800,pp,5.53855493202744,displaced_distant_message,50,19.596028768114614
+j,SegFormer-B0 / UAVid,restriction,0,70,597196800,pp,5.53855493202744,aligned_distant_message,80,95.97783945312
+j,SegFormer-B0 / UAVid,restriction,0,70,597196800,pp,5.53855493202744,displaced_distant_message,80,-105.7202362012994
+c,SegFormer-B0 / UAVid,expansion,1,70,597196800,pp,12.023713982852613,aligned_distant_message,50,88.88133381734157
+c,SegFormer-B0 / UAVid,expansion,1,70,597196800,pp,12.023713982852613,displaced_distant_message,50,71.21163494223214
+c,SegFormer-B0 / UAVid,expansion,1,70,597196800,pp,12.023713982852613,aligned_distant_message,80,101.10004011734792
+c,SegFormer-B0 / UAVid,expansion,1,70,597196800,pp,12.023713982852613,displaced_distant_message,80,97.43689345842081
+j,SegFormer-B0 / UAVid,restriction,1,70,597196800,pp,5.160149804335967,aligned_distant_message,50,75.704738651199
+j,SegFormer-B0 / UAVid,restriction,1,70,597196800,pp,5.160149804335967,displaced_distant_message,50,36.82816499470473
+j,SegFormer-B0 / UAVid,restriction,1,70,597196800,pp,5.160149804335967,aligned_distant_message,80,97.73720982731245
+j,SegFormer-B0 / UAVid,restriction,1,70,597196800,pp,5.160149804335967,displaced_distant_message,80,-80.15273372361956
+d,DeiT-Tiny / NYU Depth V2,expansion,0,654,200908800,m,0.19827790209571383,aligned_distant_message,50,60.443251967528916
+d,DeiT-Tiny / NYU Depth V2,expansion,0,654,200908800,m,0.19827790209571383,displaced_distant_message,50,11.806888056023023
+d,DeiT-Tiny / NYU Depth V2,expansion,0,654,200908800,m,0.19827790209571383,aligned_distant_message,80,93.54075486270801
+d,DeiT-Tiny / NYU Depth V2,expansion,0,654,200908800,m,0.19827790209571383,displaced_distant_message,80,91.81860604696082
+k,DeiT-Tiny / NYU Depth V2,restriction,0,654,200908800,m,0.2836709651034257,aligned_distant_message,50,70.10655417621581
+k,DeiT-Tiny / NYU Depth V2,restriction,0,654,200908800,m,0.2836709651034257,displaced_distant_message,50,40.27668636199508
+k,DeiT-Tiny / NYU Depth V2,restriction,0,654,200908800,m,0.2836709651034257,aligned_distant_message,80,96.880858528455
+k,DeiT-Tiny / NYU Depth V2,restriction,0,654,200908800,m,0.2836709651034257,displaced_distant_message,80,25.268405636322488
+d,DeiT-Tiny / NYU Depth V2,expansion,1,654,200908800,m,0.1160893013791644,aligned_distant_message,50,58.78307445530787
+d,DeiT-Tiny / NYU Depth V2,expansion,1,654,200908800,m,0.1160893013791644,displaced_distant_message,50,-32.24517116016325
+d,DeiT-Tiny / NYU Depth V2,expansion,1,654,200908800,m,0.1160893013791644,aligned_distant_message,80,95.27864451459374
+d,DeiT-Tiny / NYU Depth V2,expansion,1,654,200908800,m,0.1160893013791644,displaced_distant_message,80,82.36371083033211
+k,DeiT-Tiny / NYU Depth V2,restriction,1,654,200908800,m,0.26983525199411046,aligned_distant_message,50,71.79285960846636
+k,DeiT-Tiny / NYU Depth V2,restriction,1,654,200908800,m,0.26983525199411046,displaced_distant_message,50,38.712975522985005
+k,DeiT-Tiny / NYU Depth V2,restriction,1,654,200908800,m,0.26983525199411046,aligned_distant_message,80,97.5097175450737
+k,DeiT-Tiny / NYU Depth V2,restriction,1,654,200908800,m,0.26983525199411046,displaced_distant_message,80,20.842412118547283

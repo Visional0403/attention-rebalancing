@@ -1,0 +1,6 @@
+panel,pair,training_range,intervention,metric_unit,lower,upper,observed_center,lower_center_fraction,higher_center_fraction,interval_half_width
+a,SegFormer-B0 / UAVid,short,share_transfer,accuracy_pp,-1.3488769531250713,1.1535644531250713,-0.006103515625,0.3125,0.5625,0.001953125
+a,SegFormer-B0 / UAVid,long,share_transfer,accuracy_pp,-1.2023925781250713,1.1779785156250713,0.018310546875,0.3125,0.5625,0.001953125
+a,SegFormer-B0 / UAVid,short,local_gain,accuracy_pp,-0.74462890625,-0.0244140625,-0.4150390625,0.3125,0.5625,0.001953125
+b,DeiT-Tiny / NYU Depth V2,short,share_transfer,MAE_mm,0.253908281259596,16.228048814981967,8.241307093387773,0.3125,0.5625,0.001953125
+b,DeiT-Tiny / NYU Depth V2,long,share_transfer,MAE_mm,-12.07846585832495,-3.787287250634041,-7.932833389038829,0.3125,0.5625,0.001953125

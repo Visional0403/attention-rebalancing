@@ -1,0 +1,8 @@
+backbone,dataset,train_images,val_images,short_window_px,updates,seeds
+segformer_b0,uavid,200,70,512,14000,42 0 1
+deit_tiny,uavid,200,70,512,14000,42
+segformer_b0,deepglobe,643,160,512,14000,42
+deit_tiny,nyu_depth_v2,795,654,224,9540,42 0 1
+hiera_tiny,nyu_depth_v2,795,654,224,9540,42
+deit_tiny,ddad,4595,215,224,9190,42
+dinov2_l,nyu_depth_v2,795,654,224,9540,42

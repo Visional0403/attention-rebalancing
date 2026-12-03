@@ -1,0 +1,67 @@
+panel,pair,training_range,inference_range,seed,metric,score,original_images
+a,SegFormer-B0 / UAVid,short,short,42,mIoU_percent,67.96870290353142,70
+a,SegFormer-B0 / UAVid,short,long,42,mIoU_percent,58.33192671362849,70
+a,SegFormer-B0 / UAVid,long,short,42,mIoU_percent,59.045886082214395,70
+a,SegFormer-B0 / UAVid,long,long,42,mIoU_percent,65.76491819869177,70
+a,SegFormer-B0 / UAVid,mixed,short,42,mIoU_percent,67.36252177230213,70
+a,SegFormer-B0 / UAVid,mixed,long,42,mIoU_percent,66.47550521375707,70
+a,SegFormer-B0 / UAVid,short,short,0,mIoU_percent,67.61142290405394,70
+a,SegFormer-B0 / UAVid,short,long,0,mIoU_percent,55.851356677264576,70
+a,SegFormer-B0 / UAVid,long,short,0,mIoU_percent,58.49438411431158,70
+a,SegFormer-B0 / UAVid,long,long,0,mIoU_percent,64.03293904633902,70
+a,SegFormer-B0 / UAVid,mixed,short,0,mIoU_percent,67.39549871107344,70
+a,SegFormer-B0 / UAVid,mixed,long,0,mIoU_percent,65.42431941386354,70
+a,SegFormer-B0 / UAVid,short,short,1,mIoU_percent,67.43773177785218,70
+a,SegFormer-B0 / UAVid,short,long,1,mIoU_percent,55.41401779499956,70
+a,SegFormer-B0 / UAVid,long,short,1,mIoU_percent,60.530783013316935,70
+a,SegFormer-B0 / UAVid,long,long,1,mIoU_percent,65.69093281765291,70
+a,SegFormer-B0 / UAVid,mixed,short,1,mIoU_percent,68.44596865757849,70
+a,SegFormer-B0 / UAVid,mixed,long,1,mIoU_percent,67.38248008845432,70
+b,DeiT-Tiny / UAVid,short,short,42,mIoU_percent,63.40456765793461,70
+b,DeiT-Tiny / UAVid,short,long,42,mIoU_percent,50.87198937646462,70
+b,DeiT-Tiny / UAVid,long,short,42,mIoU_percent,47.732051802163845,70
+b,DeiT-Tiny / UAVid,long,long,42,mIoU_percent,60.7147732431273,70
+b,DeiT-Tiny / UAVid,mixed,short,42,mIoU_percent,63.25064577263922,70
+b,DeiT-Tiny / UAVid,mixed,long,42,mIoU_percent,63.595594380325856,70
+c,SegFormer-B0 / DeepGlobe,short,short,42,mIoU_percent,49.17325584466952,160
+c,SegFormer-B0 / DeepGlobe,short,long,42,mIoU_percent,46.9746482918387,160
+c,SegFormer-B0 / DeepGlobe,long,short,42,mIoU_percent,42.723986012181584,160
+c,SegFormer-B0 / DeepGlobe,long,long,42,mIoU_percent,61.27152021492917,160
+c,SegFormer-B0 / DeepGlobe,mixed,short,42,mIoU_percent,51.56871458748979,160
+c,SegFormer-B0 / DeepGlobe,mixed,long,42,mIoU_percent,50.22420343209646,160
+d,DeiT-Tiny / NYU Depth V2,short,short,42,mae_m,0.5542215588672695,654
+d,DeiT-Tiny / NYU Depth V2,short,long,42,mae_m,0.6599448171526596,654
+d,DeiT-Tiny / NYU Depth V2,long,short,42,mae_m,0.7697259699296083,654
+d,DeiT-Tiny / NYU Depth V2,long,long,42,mae_m,0.4856238705358264,654
+d,DeiT-Tiny / NYU Depth V2,mixed,short,42,mae_m,0.5419008664663294,654
+d,DeiT-Tiny / NYU Depth V2,mixed,long,42,mae_m,0.49687218471895167,654
+d,DeiT-Tiny / NYU Depth V2,short,short,0,mae_m,0.5795712721997344,654
+d,DeiT-Tiny / NYU Depth V2,short,long,0,mae_m,0.7778491742954482,654
+d,DeiT-Tiny / NYU Depth V2,long,short,0,mae_m,0.7691462994661867,654
+d,DeiT-Tiny / NYU Depth V2,long,long,0,mae_m,0.485475334362761,654
+d,DeiT-Tiny / NYU Depth V2,mixed,short,0,mae_m,0.5723635761967795,654
+d,DeiT-Tiny / NYU Depth V2,mixed,long,0,mae_m,0.5274087803561575,654
+d,DeiT-Tiny / NYU Depth V2,short,short,1,mae_m,0.5493068560147526,654
+d,DeiT-Tiny / NYU Depth V2,short,long,1,mae_m,0.665396157393917,654
+d,DeiT-Tiny / NYU Depth V2,long,short,1,mae_m,0.7507869740897635,654
+d,DeiT-Tiny / NYU Depth V2,long,long,1,mae_m,0.480951722095653,654
+d,DeiT-Tiny / NYU Depth V2,mixed,short,1,mae_m,0.5260888087595454,654
+d,DeiT-Tiny / NYU Depth V2,mixed,long,1,mae_m,0.4917582759829397,654
+e,Hiera-Tiny / NYU Depth V2,short,short,42,mae_m,0.6850764500985175,654
+e,Hiera-Tiny / NYU Depth V2,short,long,42,mae_m,1.1693970246261756,654
+e,Hiera-Tiny / NYU Depth V2,long,short,42,mae_m,0.8713460976251999,654
+e,Hiera-Tiny / NYU Depth V2,long,long,42,mae_m,0.590676280330908,654
+e,Hiera-Tiny / NYU Depth V2,mixed,short,42,mae_m,0.6229955117228377,654
+e,Hiera-Tiny / NYU Depth V2,mixed,long,42,mae_m,0.6610026809834174,654
+f,DeiT-Tiny / DDAD,short,short,42,mae_m,7.5074294732714115,215
+f,DeiT-Tiny / DDAD,short,long,42,mae_m,20.20937099667046,215
+f,DeiT-Tiny / DDAD,long,short,42,mae_m,17.412176117447476,215
+f,DeiT-Tiny / DDAD,long,long,42,mae_m,7.301981454201284,215
+f,DeiT-Tiny / DDAD,mixed,short,42,mae_m,7.665917819880574,215
+f,DeiT-Tiny / DDAD,mixed,long,42,mae_m,7.436937419798845,215
+g,DINOv2-L / NYU,short,short,42,mae_m,0.8516459641631029,654
+g,DINOv2-L / NYU,short,long,42,mae_m,1.5787360733215852,654
+g,DINOv2-L / NYU,long,short,42,mae_m,0.797428876383186,654
+g,DINOv2-L / NYU,long,long,42,mae_m,0.5184710830871019,654
+g,DINOv2-L / NYU,mixed,short,42,mae_m,0.7655589719364915,654
+g,DINOv2-L / NYU,mixed,long,42,mae_m,0.8099190854279141,654

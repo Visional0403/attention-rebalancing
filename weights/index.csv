@@ -1,0 +1,38 @@
+model,dataset,training,seed,input_protocol,filename
+DeiT-Tiny,DDAD,short,42,fixed input,deit_tiny/ddad/seed42-short.safetensors
+DeiT-Tiny,DDAD,long,42,fixed input,deit_tiny/ddad/seed42-long.safetensors
+DeiT-Tiny,DDAD,mixed,42,fixed input,deit_tiny/ddad/seed42-mixed.safetensors
+DeiT-Tiny,NYU Depth V2,short,42,fixed input,deit_tiny/nyu_depth_v2/seed42-short.safetensors
+DeiT-Tiny,NYU Depth V2,long,42,fixed input,deit_tiny/nyu_depth_v2/seed42-long.safetensors
+DeiT-Tiny,NYU Depth V2,mixed,42,fixed input,deit_tiny/nyu_depth_v2/seed42-mixed.safetensors
+DeiT-Tiny,NYU Depth V2,short,0,fixed input,deit_tiny/nyu_depth_v2/seed0-short.safetensors
+DeiT-Tiny,NYU Depth V2,long,0,fixed input,deit_tiny/nyu_depth_v2/seed0-long.safetensors
+DeiT-Tiny,NYU Depth V2,mixed,0,fixed input,deit_tiny/nyu_depth_v2/seed0-mixed.safetensors
+DeiT-Tiny,NYU Depth V2,short,1,fixed input,deit_tiny/nyu_depth_v2/seed1-short.safetensors
+DeiT-Tiny,NYU Depth V2,long,1,fixed input,deit_tiny/nyu_depth_v2/seed1-long.safetensors
+DeiT-Tiny,NYU Depth V2,mixed,1,fixed input,deit_tiny/nyu_depth_v2/seed1-mixed.safetensors
+DeiT-Tiny,NYU Depth V2,short,42,crop,deit_tiny/nyu_depth_v2/seed42-crop-short.safetensors
+DeiT-Tiny,NYU Depth V2,long,42,crop,deit_tiny/nyu_depth_v2/seed42-crop-long.safetensors
+DeiT-Tiny,UAVid,short,42,fixed input,deit_tiny/uavid/seed42-short.safetensors
+DeiT-Tiny,UAVid,long,42,fixed input,deit_tiny/uavid/seed42-long.safetensors
+DeiT-Tiny,UAVid,mixed,42,fixed input,deit_tiny/uavid/seed42-mixed.safetensors
+DINOv2-L,NYU Depth V2,short,42,fixed input,dinov2_l/nyu_depth_v2/seed42-short.safetensors
+DINOv2-L,NYU Depth V2,long,42,fixed input,dinov2_l/nyu_depth_v2/seed42-long.safetensors
+DINOv2-L,NYU Depth V2,mixed,42,fixed input,dinov2_l/nyu_depth_v2/seed42-mixed.safetensors
+Hiera-Tiny,NYU Depth V2,short,42,fixed input,hiera_tiny/nyu_depth_v2/seed42-short.safetensors
+Hiera-Tiny,NYU Depth V2,long,42,fixed input,hiera_tiny/nyu_depth_v2/seed42-long.safetensors
+Hiera-Tiny,NYU Depth V2,mixed,42,fixed input,hiera_tiny/nyu_depth_v2/seed42-mixed.safetensors
+SegFormer-B0,DeepGlobe,short,42,fixed input,segformer_b0/deepglobe/seed42-short.safetensors
+SegFormer-B0,DeepGlobe,long,42,fixed input,segformer_b0/deepglobe/seed42-long.safetensors
+SegFormer-B0,DeepGlobe,mixed,42,fixed input,segformer_b0/deepglobe/seed42-mixed.safetensors
+SegFormer-B0,UAVid,short,42,fixed input,segformer_b0/uavid/seed42-short.safetensors
+SegFormer-B0,UAVid,long,42,fixed input,segformer_b0/uavid/seed42-long.safetensors
+SegFormer-B0,UAVid,mixed,42,fixed input,segformer_b0/uavid/seed42-mixed.safetensors
+SegFormer-B0,UAVid,short,0,fixed input,segformer_b0/uavid/seed0-short.safetensors
+SegFormer-B0,UAVid,long,0,fixed input,segformer_b0/uavid/seed0-long.safetensors
+SegFormer-B0,UAVid,mixed,0,fixed input,segformer_b0/uavid/seed0-mixed.safetensors
+SegFormer-B0,UAVid,short,1,fixed input,segformer_b0/uavid/seed1-short.safetensors
+SegFormer-B0,UAVid,long,1,fixed input,segformer_b0/uavid/seed1-long.safetensors
+SegFormer-B0,UAVid,mixed,1,fixed input,segformer_b0/uavid/seed1-mixed.safetensors
+SegFormer-B0,UAVid,short,42,crop,segformer_b0/uavid/seed42-crop-short.safetensors
+SegFormer-B0,UAVid,long,42,crop,segformer_b0/uavid/seed42-crop-long.safetensors
